@@ -2,6 +2,10 @@
 
 # Laravel Rust LGPD Retention
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-retention?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-retention/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-retention/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-retention/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lgpd-retention?style=flat-square)](LICENSE.md)
+
 LGPD retention (art. 15 and 16) for [Laravel for Rust](https://laravel.com/rust). Personal data must be eliminated once processing ends: this crate reads the retention period declared on each [laravel-rust-lgpd](https://github.com/jeffersongoncalves/laravel-rust-lgpd) field and, once it ends, anonymizes that column with the column's own strategy.
 
 - **Per column:** `name` can expire after 1 year while `email` lasts 2.
