@@ -24,8 +24,8 @@ Rust port of [jeffersongoncalves/laravel-lgpd-retention](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-lgpd = "0.1"
-laravel-rust-lgpd-retention = "0.1"
+jeffersongoncalves-laravel-rust-lgpd = "0.1"
+jeffersongoncalves-laravel-rust-lgpd-retention = "0.1"
 ```
 
 ```rust

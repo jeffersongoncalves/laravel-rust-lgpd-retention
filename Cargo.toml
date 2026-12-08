@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-lgpd-retention"
+name = "jeffersongoncalves-laravel-rust-lgpd-retention"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -8,11 +8,14 @@ license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-retention"
 keywords = ["laravel", "lgpd", "retention", "privacy", "anonymization"]
 
+[lib]
+name = "laravel_rust_lgpd_retention"
+
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+jeffersongoncalves-laravel-rust-privacy = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
 
 [dev-dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
-laravel-rust-lgpd = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd" }
+jeffersongoncalves-laravel-rust-lgpd = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd" }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
