@@ -1436,7 +1436,7 @@ checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 [[package]]
 name = "jeffersongoncalves-laravel-rust-lgpd"
 version = "0.1.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-lgpd#ec99dafbd8ef632a713c1c7472dbb2a1e06402a8"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-lgpd#cb254ad8173e2f9154567cf10306e0f3e7fbf0ee"
 dependencies = [
  "jeffersongoncalves-laravel-rust-privacy",
  "laravel-rust",
@@ -1455,7 +1455,7 @@ dependencies = [
 [[package]]
 name = "jeffersongoncalves-laravel-rust-privacy"
 version = "0.2.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-privacy#517d40068ea6e6d68c8809429f3c93069c432b3c"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-privacy#d1567ac02b3e30831c60794f45d9b7c764e25131"
 dependencies = [
  "hex",
  "hmac",
